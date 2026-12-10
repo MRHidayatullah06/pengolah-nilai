@@ -83,21 +83,5 @@
                 <span>Masuk ke Aplikasi</span>
             </button>
         </form>
-
-        <!-- Quick Demo Helper -->
-        <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800">
-            <p class="text-[11px] font-semibold text-center text-slate-400 mb-2.5">Isi Cepat Akun Demo Seeder:</p>
-            <div class="grid grid-cols-2 gap-2">
-                <button type="button" @click="fillDemo('admin')"
-                        class="py-2 px-3 rounded-xl text-xs font-semibold bg-purple-50 hover:bg-purple-100 text-purple-700 dark:bg-purple-500/10 dark:hover:bg-purple-500/20 dark:text-purple-300 transition">
-                    <i class="fa-solid fa-shield-halved mr-1"></i> Akun Admin
-                </button>
-                <button type="button" @click="fillDemo('guru')"
-                        class="py-2 px-3 rounded-xl text-xs font-semibold bg-emerald-50 hover:bg-emerald-100 text-emerald-700 dark:bg-emerald-500/10 dark:hover:bg-emerald-500/20 dark:text-emerald-300 transition">
-                    <i class="fa-solid fa-chalkboard-user mr-1"></i> Akun Guru
-                </button>
-            </div>
-        </div>
-    </div>
 </div>
 @endsection
