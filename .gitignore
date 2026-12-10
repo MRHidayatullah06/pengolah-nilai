@@ -32,5 +32,4 @@ yarn-error.log
 /.idea
 /.vscode
 /.vercel
-echo "*.md" >> .gitignore
-
+*.md
